@@ -22,6 +22,7 @@ Validation commands:
 
 # Stage 3:
 Added FIFO 4 way entry store-buffer
+
 Store-buffer load hazard rules:
 - Cacheable loads search buffered stores from youngest older entry to oldest.
 - If the youngest overlapping store fully covers the requested bytes, the load forwards from that store.
